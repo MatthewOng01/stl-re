@@ -1,0 +1,45 @@
+Arms-Length?,Sale Type,Observations,Percent,Description,Explanation
+,0,452,0.705%,Unresearched,Unresearched
+,10,25728,40.136%,Valid,"Improved, open market, arms length"
+,11,5679,8.859%,Investor,Investor
+,20,707,1.103%,Multi Loc.,Multiple Locations                                          
+,21,1072,1.672%,Multi Adj.,Multiple Adjacent Parcels                                   
+,22,674,1.051%,Redev.,Redevelopment                                               
+,24,24,0.037%,Part Ind.,Multiple and Adjacent Parcels
+,25,18,0.028%,House/Vacant Lot,House With Vacant Lot
+,26,29,0.045%,Multi-Valid,Multi-Parcel Sale - Valid
+,27,15,0.023%,Multi-Invalid,Multi-Parcel Sale - Invalid
+,30,521,0.813%,Vacant Land,"Vacant land, open market, arms length"
+,31,11,0.017%,Land+Demo Unadj,Price includes Acquisitions & Demolitions/Non-Adjusted      
+,33,327,0.510%,LRA Vacant Land,LRA Vacant Land
+,34,4,0.006%,Val. Adjacent Land,Valid Adjacent Land                                         
+,35,182,0.284%,Lot/Garage,Parking Lot/Garage Space
+,36,48,0.075%,Condo/Parking,Condo With Garage/Parking Space
+,37,13,0.020%,Condo/No Parking,Condo Without Garage/Parking space
+,40,7543,11.767%,Not Open,Never on Open Market                                        
+,41,8,0.012%,LCRA/PIE,Land Clearance/Planned Industrial Expansion                 
+,42,970,1.513%,Government,Either party was government agency                          
+,43,334,0.521%,Prob/est.,Probate
+,44,2,0.003%,Inc Demo Unadj-Valid,Price Includes Acquisitions & Demolitons/NonAdjusted-Valid
+,46,305,0.476%,Gift,Gift
+,47,19,0.030%,Exempt,Either party enjoys exempt status                           
+,48,16,0.025%,Exempt - Valid,Either Party Exempt - Valid
+,49,2,0.003%,Exempt - Invalid,Either Party Exempt - Invalid
+,50,3,0.005%,Changed Aff.,Usage Rehabbed after sale                                   
+,51,2246,3.504%,Rehab Before,Bldg. Rehabbed prior to sale                                
+,52,15,0.023%,V & V,Vacant & Vandalized                                         
+,53,734,1.145%,V & B,Vacant & Boarded                                            
+,54,93,0.145%,Shell Value,Shell Value                                                 
+,56,9,0.014%,Shell Value-Invalid,Shell Value - Invalid
+,60,1055,1.646%,Related Parties,Buyer & Seller Related                                      
+,61,43,0.067%,Inter-Corp.,Inter-Corporation Sale                                      
+,70,6740,10.514%,Foreclosure,Foreclosure
+,71,764,1.192%,Tax-LRA,Sold from LRA
+,80,4036,6.296%,Forec. Sale,Sale after foreclosure
+,81,2,0.003%,Inc Business,Sale Included Business
+,83,3,0.005%,Inc Business-Valid,Sale Included Business - Valid
+,90,3243,5.059%,Misc.,"Miscellaneous (Loan Assumption, etc.)                       "
+,91,2,0.003%,Improved,Sale should be only used to analyze Improved property       
+,98,52,0.081%,Zero Value,Zero $ or $1 recorded                                       
+,99,359,0.560%,Unverified,Unverified
+,,64102,,,
