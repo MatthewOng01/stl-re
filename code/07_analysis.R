@@ -43,7 +43,7 @@ export_table <- function(data, stem, width = 3200) {
 assessment <- read_parquet("data_export/assessment_panel.parquet")
 sales <- read_parquet("data_export/sale_transactions.parquet")
 
-
+names(sales)[names(sales) == "SaleYear"] <- "Year"
 
 # Regression models
 
@@ -76,14 +76,14 @@ etable(
 # Sales
   # m3: contunious
 m3 <- feols(
-  log_SalePrice ~ dist_stadium_mi * post | HANDLE + SaleYear,
+  log_SalePrice ~ dist_stadium_mi * post | HANDLE + Year,
   data = sales,
   vcov = ~ HANDLE
 )
 
   # m4: distance-band
 m4 <- feols(
-  log_SalePrice ~ (within_2.5 + dist_2.5_5) * post | HANDLE + SaleYear,
+  log_SalePrice ~ (within_2.5 + dist_2.5_5) * post | HANDLE + Year,
   data = sales,
   vcov = ~ HANDLE
 )
@@ -96,9 +96,24 @@ etable(
   digits = 4
 )
 
+etable(
+  m1, m3,
+  headers = c("Continuous Distance"),
+  keep = "%:post",
+  digits = 4
+)
+
+etable(
+  m2, m4,
+  headers = c("Distance-Band"),
+  keep = "%:post",
+  digits = 4
+)
+
 #===
 #  Export Tables
 #===
+# Assessment
 etable(
   m1, m2,
   tex = TRUE,
@@ -106,6 +121,7 @@ etable(
   replace = TRUE
 )
 
+# Sales
 etable(
   m3, m4,
   tex = TRUE,
@@ -121,15 +137,29 @@ etable(
   replace = TRUE
 )
 
-# Table for distance bands
+# table for distnace bands
 etable(
   m2, m4,
   tex = TRUE,
-  file = "figures/models/band_results_table.tex",
+  file = "figures/models/distance-band_results_table.tex",
   replace = TRUE
 )
 
-#### Band Regression Only
+
+#### Invididual
+etable(
+  m1,
+  headers = c("Assessed Value: Contunious Distance"),
+  keep = "%:post",
+  digits = 4
+)
+
+etable(
+  m1,
+  tex = TRUE,
+  file = "figures/models/assessment_contunious.tex",
+  replace = TRUE
+)
 
 etable(
   m2,
@@ -142,6 +172,20 @@ etable(
   m2,
   tex = TRUE,
   file = "figures/models/assessment_bands.tex",
+  replace = TRUE
+)
+
+etable(
+  m3,
+  headers = c("Sales Price: Contunious Distance"),
+  keep = "%:post",
+  digits = 4
+)
+
+etable(
+  m3,
+  tex = TRUE,
+  file = "figures/models/sales_contunious.tex",
   replace = TRUE
 )
 
