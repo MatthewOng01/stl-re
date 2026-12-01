@@ -37,12 +37,16 @@ The scripts cover data cleaning, spatial investigation, building two panel data 
 
 The raw data used to construct the processed exports were downloaded from the [City of St. Louis open data portal](https://www.stlouis-mo.gov/data/datasets/dataset.cfm?id=82).
 
+## Why Python and R?
+I began my data cleaning in Python. I switched to R for the regression analysis because I use the `SpatialInference` package from [Alexander Lehner](https://github.com/axlehner/SpatialInference) (2026) for Conley Standard Error bandwidth selection. The package only exists in R.
+
 ## Empirical approach
 
 The study estimates two difference-in-differences specifications following Ahlfeldt and Kavetsos (2012) for log assessed values and log sale prices:
 
-- **Continuous distance.** Interacts distance from the stadium with a post-departure indicator to estimate how the pre-to-post change varies per additional mile.
 - **Distance bands.** Compares changes for parcels within 2.5 miles and parcels more than 2.5 and up to 5 miles away with changes for parcels more than 5 miles away.
+- **Continuous distance.** Interacts distance from the stadium with a post-departure indicator to estimate how the pre-to-post change varies per additional mile.
+
 
 The models include parcel and year fixed effects. The analysis compares parcel-clustered standard errors with Conley spatial standard errors across several bandwidths, including the 2-mile inverted-U-informed and 3.76-mile covariogram-informed cutoffs.
 
